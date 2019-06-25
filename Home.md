@@ -1,9 +1,9 @@
 ***
 ## 工具操作：<br/>
 * 工具機教學<br/>
-   * Bosch工具機系列教學：https://www.youtube.com/channel/UCwswMugrk6PcrX7zSlbutlQ <br/>
-   * Makita工具機系列教學：https://www.youtube.com/channel/UCcPdJEIprgA1X3nECUBzTLw <br/>
-   * Milwaukee工具機系列教學：https://www.youtube.com/channel/UCc17u-_v3YFz3YFeqEe3AOQ <br/>
+   * Bosch 工具機系列教學：https://reurl.cc/ndjd6 <br/>
+   * Makita 工具機系列教學：https://reurl.cc/0080K <br/>
+   * Milwaukee 工具機系列教學：https://reurl.cc/1AaA8 <br/>
 * 背負式安全繩教學<br/>
    * 快速示範穿著教學：https://www.youtube.com/watch?v=YJpgU4oJf-s <br/>
    * 完整說明穿著教學：https://www.youtube.com/watch?v=Aza-s-uuaY8 <br/>
