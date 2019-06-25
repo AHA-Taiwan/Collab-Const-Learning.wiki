@@ -1,5 +1,16 @@
 ***
-## 施工培訓教材：<br/>
+## 工具操作：<br/>
+* 工具機教學<br/>
+   * Bosch工具機系列教學：https://www.youtube.com/channel/UCwswMugrk6PcrX7zSlbutlQ <br/>
+   * Makita工具機系列教學：https://www.youtube.com/channel/UCcPdJEIprgA1X3nECUBzTLw <br/>
+   * Milwaukee工具機系列教學：https://www.youtube.com/channel/UCc17u-_v3YFz3YFeqEe3AOQ <br/>
+* 背負式安全繩教學<br/>
+   * 快速示範穿著教學：https://www.youtube.com/watch?v=YJpgU4oJf-s <br/>
+   * 完整說明穿著教學：https://www.youtube.com/watch?v=Aza-s-uuaY8 <br/>
+* 鷹架組裝教學<br/>
+   * 假設工程鷹架搭設教學：https://www.youtube.com/watch?v=v1e5B-SHT0A <br/>
+***
+## 材料加工：<br/>
 * 長期課程 Long-term Courses<br/>
    * 多種木工輔助教學：https://www.youtube.com/watch?v=pnGrmdY-lMs <br/>
    * 修邊及修邊機教學：https://www.youtube.com/watch?v=o2khT5w8vWg <br/>
@@ -7,6 +18,65 @@
 * 短期訓練 Short-term Training<br/>
    * 21堂木工短講：https://reurl.cc/gpd5N <br/>
    * 09堂基礎示範：https://reurl.cc/LLEGL <br/>
-* 現場教學 Handbook<br/>
-   * 現場施工手冊：https://reurl.cc/WMnmy <br/>
 ***
+## 構造技術：<br/>
+![](https://drive.google.com/uc?export=view&id=1EK_tgM40aTvkde9S8ccHTKlHUnK66PLk)
+***
+
+### **竹系**
+
+**編織竹構**<br> 
+* Weaving 2009.	雙龍 手工藝教室 來源：2009 蔡仁惠老師<br> 
+
+**二夾一**<br> 
+* Clamping B 2015. 峨眉 農村竹構 來源：2015 許倍銜老師<br> 
+* Clamping B 2016. 峨眉 智慧溫網室 來源：2016 許倍銜老師<br> 
+
+**羅馬鞋**<br> 
+* Roman 2018. 潮厝 穹頂書屋 來源：2018 甘銘源建築師<br> 
+ 
+***
+
+### **木系**
+
+**二夾一**<br>
+* Clamping W 2012. 都歷 故事亭 來源：2012 侯君昊老師<br> 
+* Clamping W 2013. 富山 閱讀亭 來源：2013 龔書章老師<br> 
+* Adobe & Clamping W 2017. 左鎮 生活舞台 來源：2017 簡聖芬老師<br> 
+* Clamping W 2018. 大安 休憩亭 來源：2018 龔書章老師<br> 
+
+**鐵件實木**<br>
+* Sheets T 2010. 羅羅谷 閱讀書屋 來源：2010 楊詩弘老師<br> 
+* Sheets T 2012. 達魯瑪克 記憶亭 來源：2012 楊詩弘老師<br> 
+* Sheets T 2013. 海端 文化樹屋 來源：2013 楊詩弘老師<br> 
+* Sheets T 2014. 大溪 棒球夢公園 來源：2014 楊詩弘老師<br> 
+* Sheets T 2015. 水田 夢想角落 來源：2015 楊詩弘老師<br> 
+* Sheets T 2016. 南澳 奇南角落 來源：2016 楊詩弘老師<br> 
+* Sheets T 2017. 南澳 山林童趣園 來源：2017 楊詩弘老師<br> 
+* Sheets K 2017. 七股 桶間寮 來源：2017 謝秉銓老師<br> 
+* Sheets K 2018. 桃源 建山書屋 來源：2018 謝秉銓老師<br> 
+* Sheets H 2017. 峨眉 茶空間 來源：2017 許倍銜老師<br> 
+
+**Wiki**<br>
+* Wiki H 2016. 新埔 開放書屋 來源：2016 侯君昊老師<br> 
+* Wiki F 2018-01. 豐原 生活工具站 來源：2018 侯君昊老師<br> 
+* Wiki F 2018-02. 橫山 學習體驗櫃 來源：2018 侯君昊老師<br> 
+
+**樹承重**<br>
+* Tree P 2016. 馬祖 起學堂 來源：2016 簡聖芬老師<br> 
+* Tree P 2018. 同安 天空舞台 來源：2018 簡聖芬老師<br> 
+* [Tree N 2017. 新埔 瞭望台 來源：2017 侯君昊老師](https://github.com/LawrenceChien/2017-PPES-Lookout-Project)<br> 
+
+***
+
+### **磚系**
+
+**窯燒紅磚**<br>
+* Brick 2011. 尼泊爾 聯新醫療站 來源：2011 龔書章老師<br> 
+
+**土埆泥磚**<br>
+* Adobe & Clamping W 2017. 左鎮 生活舞台 來源：2017 簡聖芬老師<br> 
+
+***
+
+![](https://drive.google.com/uc?export=view&id=1-9DltFKOrhBb0RZJ_2JtmFktzEoapp1P)
